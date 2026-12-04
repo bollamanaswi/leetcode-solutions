@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1642-furthest-building-you-can-reach](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [1672-richest-customer-wealth](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
+| [1710-maximum-units-on-a-truck](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2012-sum-of-beauty-in-the-array](https://github.com/bollamanaswi/leetcode-solutions/tree/master/2012-sum-of-beauty-in-the-array) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1323-maximum-69-number](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1642-furthest-building-you-can-reach](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
+| [1710-maximum-units-on-a-truck](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/bollamanaswi/leetcode-solutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Sorting
 |  |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0891-sum-of-subsequence-widths](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0891-sum-of-subsequence-widths) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1710-maximum-units-on-a-truck](https://github.com/bollamanaswi/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2733-neither-minimum-nor-maximum](https://github.com/bollamanaswi/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
 | [2785-sort-vowels-in-a-string](https://github.com/bollamanaswi/leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 ## Matrix
