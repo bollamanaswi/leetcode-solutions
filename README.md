@@ -472,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0563-binary-tree-tilt](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0563-binary-tree-tilt) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -485,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0563-binary-tree-tilt](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0563-binary-tree-tilt) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -502,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0563-binary-tree-tilt](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0563-binary-tree-tilt) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -510,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0897-increasing-order-search-tree](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Design
 |  |
 | ------- |
