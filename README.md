@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0065-valid-number](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0067-add-binary) |
+| [0091-decode-ways](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0224-basic-calculator](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0242-valid-anagram) |
@@ -430,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0064-minimum-path-sum) |
+| [0091-decode-ways](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/bollamanaswi/leetcode-solutions/tree/master/0322-coin-change) |
